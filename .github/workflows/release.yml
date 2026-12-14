@@ -34,7 +34,7 @@ jobs:
             echo '::error::Configure the RELEASE_PLEASE_TOKEN repository secret with Contents, Pull requests, and Issues read/write permissions.'
             exit 1
           fi
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.2
         id: release
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
