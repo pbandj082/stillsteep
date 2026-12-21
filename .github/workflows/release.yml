@@ -34,7 +34,7 @@ jobs:
             echo '::error::Configure the RELEASE_PLEASE_TOKEN repository secret with Contents, Pull requests, and Issues read/write permissions.'
             exit 1
           fi
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.3
         id: release
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
@@ -67,7 +67,7 @@ jobs:
         with:
           ref: refs/tags/${{ env.RELEASE_TAG }}
           persist-credentials: false
-      - uses: subosito/flutter-action@v2.23.0
+      - uses: subosito/flutter-action@v2.24.0
         with:
           channel: stable
           flutter-version: '3.47.7'
